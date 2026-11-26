@@ -353,6 +353,80 @@
   margin-right: 12px;
 }
 
+.document-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.document-list li {
+  border-bottom: 1px solid #dfdfdf;
+}
+
+.document-list li:last-child {
+  border-bottom: 0;
+}
+
+.document-link {
+  align-items: center;
+  color: #2b7eb7;
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  padding: 14px 8px;
+  text-decoration: none;
+}
+
+.document-link:hover,
+.document-link:focus {
+  background-color: #f2f2f2;
+  color: #1e5c87;
+  outline: 2px solid #2b7eb7;
+  outline-offset: -2px;
+}
+
+.document-name {
+  color: #373737;
+  font-weight: 400;
+}
+
+.document-action {
+  flex: 0 0 auto;
+  font-size: 14px;
+}
+
+.back-link {
+  color: #2b7eb7;
+  display: inline-block;
+  margin-top: 18px;
+  text-decoration: none;
+}
+
+.page-back-link {
+  color: #fff;
+  display: inline-block;
+  margin: 0 0 12px 20px;
+  text-decoration: none;
+}
+
+.page-back-link:hover,
+.page-back-link:focus {
+  text-decoration: underline;
+}
+
+.document-language-heading {
+  color: #373737;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0 0 8px;
+}
+
+.back-link:hover,
+.back-link:focus {
+  text-decoration: underline;
+}
+
 @media screen and (max-width: 767px) {
   .row-container {
     flex-direction: column;
